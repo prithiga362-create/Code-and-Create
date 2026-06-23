@@ -1,0 +1,36 @@
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+int income=sc.nextInt();
+double tax=0;
+if(income<=300000)
+{
+    tax=0;
+}
+else if(income>300000 && income<=600000 )
+{
+    tax=(0.05)*(income-300000);
+}
+else if(income>600000 && income<=900000)
+{
+    tax=15000+((0.10)*(income-600000));
+}
+else if (income>900000 && income<=1200000)
+{
+    tax=45000+((0.15)*(income-900000));
+}
+else if(income>1200000 && income<=1500000)
+{
+    tax=90000+((0.10)*(income-1200000));
+}
+else
+{
+
+    tax=150000+((0.30)*(income-1500000));
+}
+    
+System.out.println(tax);
+	}
+}
